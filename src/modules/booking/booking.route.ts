@@ -3,7 +3,7 @@ import express from "express";
 import { bookingController } from "./booking.controller.js";
 import { bookingValidation } from "./booking.validation.js";
 
-import { authMiddleware } from "../auth/auth.middleware.js";
+import { authMiddleware } from "../../middleware/auth.middleware.js";
 
 const router = express.Router();
 

@@ -1,9 +1,9 @@
 import { Request, Response, NextFunction } from "express";
 import jwt, { JwtPayload } from "jsonwebtoken";
 
-import env from "../../config/env.js";
-import { AppError } from "../../utils/app-error.js";
-import { UserRole } from "./auth.interface.js";
+import env from "../config/env.js";
+import { AppError } from "../utils/app-error.js";
+import { UserRole } from "../modules/auth/auth.interface.js";
 
 interface TokenPayload extends JwtPayload {
   id: number;

@@ -3,7 +3,7 @@ import express from "express";
 import { eventController } from "./event.controller.js";
 import { eventValidation } from "./event.validation.js";
 
-import { authMiddleware } from "../auth/auth.middleware.js";
+import { authMiddleware } from "../../middleware/auth.middleware.js";
 import { authorizeRole } from "../auth/role.middleware.js";
 
 const router = express.Router();
