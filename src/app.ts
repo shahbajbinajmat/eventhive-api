@@ -16,6 +16,9 @@ app.use(express.urlencoded({ extended: true }));
 app.use("/api/v1/auth", authRouter);
 app.use("/api/v1/events", eventRouter);
 app.use("/api/v1/bookings", bookingRouter);
+app.get("/", (_req, res) => {
+  res.status(200).json({ status: "ok", api: "eventhive", version: "v1" });
+});
 
 app.use(errorMiddleware);
 
