@@ -798,7 +798,8 @@ The application connects to a PostgreSQL database using the native `pg` Pool dri
 
 ## 🎤 Technical Interview Video
 
-**Video Link:** [Add your Google Drive or YouTube Unlisted video link here]
+**Video Link: 1** [[(https://drive.google.com/file/d/1iiXX3tU4w25MzBozcZ3-CnAdOVZCyJo9/view?usp=sharing)]]
+**Video Link: 2** [[(https://drive.google.com/file/d/16IFBwA6uND321-70Yd8nVxxXH8LPO00Z/view?usp=sharing)]]
 
 The assignment requires answering any two of the following topics:
 
